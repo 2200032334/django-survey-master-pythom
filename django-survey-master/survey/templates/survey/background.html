@@ -1,0 +1,21 @@
+{% load static %}
+
+<!Doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>background Image Example</title>
+    <style>
+        body {
+            background-image: url('{% static 'images/background.jpg' %}');
+            background-size: cover;
+            /* Add any additional background properties here */
+        }
+    </style>
+</head>
+<body>
+    <h1>This is your HTML content</h1>
+    <p>Life at KLU</p>
+</body>
+</html>

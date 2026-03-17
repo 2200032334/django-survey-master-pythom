@@ -1,0 +1,22 @@
+{% extends "_base.html" %}
+{% block title %}Surveys{% endblock %}
+
+{% block content %}
+<style>
+    /* Add CSS styles here */
+    body {
+        background-image: url('/static/images/background.jpg'); /* Adjust the path as needed */
+        background-size: cover; /* Adjust the size of the background image */
+        /* Add any additional background properties here */
+    }
+</style>
+
+<div class="ui center aligned basic very padded segment">
+    <h1 class="ui header">Survey Creator
+        <div class="sub header">Create surveys and share them with your friends</div>
+    </h1>
+    <a href="{% url 'login' %}">
+        <div class="ui primary button">Get Started</div>
+    </a>
+</div>
+{% endblock %}
